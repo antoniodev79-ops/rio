@@ -11,10 +11,13 @@
       scroll-behavior: smooth;
     }
     .gradient-text {
-      background: linear-gradient(135deg, #1e40af 0%, #0891b2 100%);
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
+    }
+    .gold-text {
+      color: #f59e0b;
     }
     .hover-scale {
       transition: transform 0.3s ease;
@@ -35,72 +38,156 @@
         transform: translateY(0);
       }
     }
+    .badge-gold {
+      background-color: #f59e0b;
+      color: white;
+    }
+    .icon-gold {
+      color: #f59e0b;
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 scroll-smooth">
 
 <!-- Navigation -->
-<nav class="bg-white shadow-lg sticky top-0 z-50">
+<nav class="bg-slate-950 shadow-lg sticky top-0 z-50">
   <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-    <div class="text-2xl font-bold gradient-text">
-      <i class="fas fa-certificate mr-2"></i>Rio Kurniawan
+    <div class="text-2xl font-bold text-white flex items-center gap-2">
+      <div class="w-10 h-10 bg-gradient-to-br from-amber-400 to-amber-600 rounded-full flex items-center justify-center">
+        <i class="fas fa-shield text-white font-bold"></i>
+      </div>
+      <div>
+        <div class="text-sm gold-text">SERTIFIKASI</div>
+        <div>UMKM & MBG</div>
+      </div>
     </div>
-    <div class="hidden md:flex gap-8">
-      <a href="#beranda" class="hover:text-blue-600 transition">Beranda</a>
-      <a href="#layanan" class="hover:text-blue-600 transition">Layanan</a>
-      <a href="#tentang" class="hover:text-blue-600 transition">Tentang</a>
-      <a href="#testimoni" class="hover:text-blue-600 transition">Testimoni</a>
-      <a href="#kontak" class="hover:text-blue-600 transition">Kontak</a>
+    <div class="hidden md:flex gap-8 text-white">
+      <a href="#beranda" class="hover:text-amber-400 transition">Beranda</a>
+      <a href="#tentang" class="hover:text-amber-400 transition">Tentang</a>
+      <a href="#layanan" class="hover:text-amber-400 transition">Layanan</a>
+      <a href="#keunggulan" class="hover:text-amber-400 transition">Keunggulan</a>
+      <a href="#kontak" class="hover:text-amber-400 transition">Kontak</a>
     </div>
-    <button class="md:hidden text-2xl">
+    <a href="https://wa.me/6285641506967" target="_blank" class="hidden md:flex badge-gold px-4 py-2 rounded-lg font-bold hover:bg-amber-600 transition">
+      <i class="fas fa-whatsapp mr-2"></i> Konsultasi Gratis
+    </a>
+    <button class="md:hidden text-white text-2xl">
       <i class="fas fa-bars"></i>
     </button>
   </div>
 </nav>
 
 <!-- Hero Section -->
-<section id="beranda" class="bg-gradient-to-r from-blue-900 to-cyan-600 text-white min-h-screen flex items-center px-6 pt-20">
+<section id="beranda" class="bg-gradient-to-r from-slate-950 via-blue-950 to-slate-950 text-white min-h-screen flex items-center px-6 pt-20">
   <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center w-full">
     <div class="fade-in">
-      <h1 class="text-5xl md:text-6xl font-bold mb-6">Sertifikasi UMKM & MBG</h1>
-      <p class="text-xl text-slate-200 mb-8">
-        Pendampingan profesional untuk sertifikasi halal, legalitas usaha, dan digitalisasi UMKM Anda dengan pengalaman bertahun-tahun.
+      <div class="inline-block border border-amber-400 text-amber-400 px-4 py-2 rounded-full text-sm mb-6">
+        <i class="fas fa-star mr-2"></i>Pendampingan Profesional
+      </div>
+      <h1 class="text-5xl md:text-6xl font-bold mb-6">
+        SERTIFIKASI
+        <span class="gold-text block">UMKM & MBG</span>
+      </h1>
+      <p class="text-lg text-slate-300 mb-8">
+        Solusi lengkap untuk legalitas usaha, sertifikasi halal, dan pendampingan program MBG bagi UMKM.
       </p>
-      <div class="flex gap-4 flex-wrap">
-        <a href="#kontak" class="bg-white text-blue-900 px-8 py-3 rounded-lg font-bold hover:bg-slate-100 transition">
-          Konsultasi Gratis
+      <div class="flex gap-4 mb-8 flex-wrap">
+        <a href="https://wa.me/6285641506967" target="_blank" class="badge-gold px-8 py-3 rounded-lg font-bold hover:bg-amber-600 transition inline-flex items-center gap-2">
+          <i class="fas fa-whatsapp"></i> Konsultasi Gratis
         </a>
-        <a href="#layanan" class="border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-blue-900 transition">
-          Pelajari Lebih Lanjut
+        <a href="#layanan" class="border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-slate-950 transition inline-flex items-center gap-2">
+          Lihat Layanan <i class="fas fa-arrow-right"></i>
         </a>
       </div>
+
+      <!-- Features -->
+      <div class="flex gap-8 text-sm">
+        <div class="flex items-center gap-2">
+          <i class="fas fa-award text-amber-400 text-xl"></i>
+          <span>Profesional</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fas fa-file-alt text-amber-400 text-xl"></i>
+          <span>Terpercaya</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fas fa-handshake text-amber-400 text-xl"></i>
+          <span>Amanah</span>
+        </div>
+      </div>
     </div>
-    <div class="fade-in">
-      <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop"
-           class="rounded-3xl shadow-2xl w-full">
+
+    <div class="fade-in hidden md:block">
+      <div class="relative">
+        <div class="absolute -inset-4 bg-gradient-to-r from-amber-400 to-amber-600 rounded-3xl blur opacity-20"></div>
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop"
+             class="relative rounded-3xl shadow-2xl w-full">
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Stats Section -->
-<section class="py-16 px-6 bg-white">
+<!-- Profil Section -->
+<section id="tentang" class="py-20 px-6 bg-white">
   <div class="max-w-7xl mx-auto">
-    <div class="grid md:grid-cols-4 gap-8 text-center">
-      <div>
-        <div class="text-4xl font-bold text-blue-600 mb-2">500+</div>
-        <p class="text-slate-600">Klien Terlayani</p>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="relative">
+        <div class="absolute -inset-2 bg-gradient-to-r from-amber-400 to-amber-600 rounded-2xl blur opacity-30"></div>
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=500&auto=format&fit=crop"
+             class="relative rounded-2xl shadow-lg w-full">
       </div>
+
       <div>
-        <div class="text-4xl font-bold text-cyan-600 mb-2">15+</div>
-        <p class="text-slate-600">Tahun Pengalaman</p>
-      </div>
-      <div>
-        <div class="text-4xl font-bold text-blue-600 mb-2">98%</div>
-        <p class="text-slate-600">Tingkat Kepuasan</p>
-      </div>
-      <div>
-        <div class="text-4xl font-bold text-cyan-600 mb-2">24/7</div>
-        <p class="text-slate-600">Dukungan Tersedia</p>
+        <div class="inline-block badge-gold text-white px-4 py-2 rounded-lg text-sm font-bold mb-4">
+          PROFIL PETUGAS
+        </div>
+        
+        <h2 class="text-4xl font-bold mb-2">Rio Kurniawan</h2>
+        <p class="text-2xl gold-text font-bold mb-6">Petugas PPH & Penyelia Halal</p>
+
+        <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+          Berpengalaman dalam pendampingan sertifikasi halal UMKM, legalitas usaha, dan konsultasi program MBG. Siap membimbu UMKM naik kelas dengan layanan profesional, cepat, dan terpercaya.
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-4 gap-4 mb-8">
+          <div class="text-center">
+            <div class="text-3xl font-bold gold-text">100+</div>
+            <p class="text-sm text-slate-600">UMKM Dibimbu</p>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold gold-text">200+</div>
+            <p class="text-sm text-slate-600">Sertifikasi Halal</p>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold gold-text">50+</div>
+            <p class="text-sm text-slate-600">Program MBG</p>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold gold-text">100%</div>
+            <p class="text-sm text-slate-600">Kepuasan Klien</p>
+          </div>
+        </div>
+
+        <!-- Qualities -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex items-center gap-3 bg-slate-50 p-4 rounded-lg">
+            <i class="fas fa-check-circle text-amber-400 text-xl"></i>
+            <span class="font-bold">Kompeten</span>
+          </div>
+          <div class="flex items-center gap-3 bg-slate-50 p-4 rounded-lg">
+            <i class="fas fa-check-circle text-amber-400 text-xl"></i>
+            <span class="font-bold">Berpengalaman</span>
+          </div>
+          <div class="flex items-center gap-3 bg-slate-50 p-4 rounded-lg">
+            <i class="fas fa-check-circle text-amber-400 text-xl"></i>
+            <span class="font-bold">Amanah</span>
+          </div>
+          <div class="flex items-center gap-3 bg-slate-50 p-4 rounded-lg">
+            <i class="fas fa-check-circle text-amber-400 text-xl"></i>
+            <span class="font-bold">Responsif</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -110,207 +197,124 @@
 <section id="layanan" class="py-20 px-6 bg-slate-100">
   <div class="max-w-7xl mx-auto">
     <div class="text-center mb-16">
-      <h2 class="text-4xl font-bold mb-4 gradient-text">Layanan Kami</h2>
-      <p class="text-xl text-slate-600">Solusi lengkap untuk mengembangkan bisnis UMKM Anda</p>
+      <h2 class="text-4xl font-bold mb-4">LAYANAN KAMI</h2>
+      <p class="text-xl text-slate-600">Kami menyediakan layanan terbaik untuk mendukung pertumbuhan UMKM Anda.</p>
     </div>
 
     <div class="grid md:grid-cols-3 gap-8">
       <!-- Service 1 -->
-      <div class="hover-scale bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-600">
-        <div class="text-5xl text-blue-600 mb-4">
-          <i class="fas fa-star"></i>
+      <div class="hover-scale bg-white p-8 rounded-2xl shadow-lg border-t-4 border-slate-950">
+        <div class="w-16 h-16 bg-slate-950 rounded-full flex items-center justify-center mb-6">
+          <i class="fas fa-award text-3xl icon-gold"></i>
         </div>
         <h3 class="text-2xl font-bold mb-4">Sertifikasi Halal</h3>
         <p class="text-slate-600 mb-6">
-          Pendampingan lengkap sertifikasi halal UMKM dari persiapan hingga verifikasi oleh lembaga resmi.
+          Pendampingan lengkap proses sertifikasi halal untuk produk UMKM sesuai ketentuan BPJPH.
         </p>
         <ul class="text-sm text-slate-600 space-y-2">
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Konsultasi awal gratis</li>
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Persiapan dokumen</li>
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Audit kesiapan</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Konsultasi awal gratis</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Audit kesiapan pabrik</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Persiapan dokumen lengkap</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Pendampingan proses verifikasi</li>
         </ul>
       </div>
 
       <!-- Service 2 -->
-      <div class="hover-scale bg-white p-8 rounded-2xl shadow-lg border-t-4 border-cyan-600">
-        <div class="text-5xl text-cyan-600 mb-4">
-          <i class="fas fa-briefcase"></i>
+      <div class="hover-scale bg-white p-8 rounded-2xl shadow-lg border-t-4 border-slate-950">
+        <div class="w-16 h-16 bg-slate-950 rounded-full flex items-center justify-center mb-6">
+          <i class="fas fa-file-contract text-3xl icon-gold"></i>
         </div>
         <h3 class="text-2xl font-bold mb-4">Pendampingan MBG</h3>
         <p class="text-slate-600 mb-6">
-          Konsultasi administrasi dan teknis program Menteri Bertumbuhkembang untuk akses pembiayaan.
+          Pendampingan administrasi dan konsultasi program MBG untuk mendukung pelaku usaha.
         </p>
         <ul class="text-sm text-slate-600 space-y-2">
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Penilaian kelayakan usaha</li>
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Persiapan proposal</li>
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Pendampingan verifikasi</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Analisis kelayakan usaha</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Persiapan proposal bisnis</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Konsultasi dengan lembaga</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Pendampingan hingga cair</li>
         </ul>
       </div>
 
       <!-- Service 3 -->
-      <div class="hover-scale bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-400">
-        <div class="text-5xl text-blue-400 mb-4">
-          <i class="fas fa-globe"></i>
+      <div class="hover-scale bg-white p-8 rounded-2xl shadow-lg border-t-4 border-slate-950">
+        <div class="w-16 h-16 bg-slate-950 rounded-full flex items-center justify-center mb-6">
+          <i class="fas fa-chart-line text-3xl icon-gold"></i>
         </div>
         <h3 class="text-2xl font-bold mb-4">Digitalisasi UMKM</h3>
         <p class="text-slate-600 mb-6">
-          Solusi digital untuk meningkatkan visibilitas dan penjualan bisnis Anda di era digital.
+          Pembuatan website, branding, QRIS, dan pemasaran digital untuk meningkatkan penjualan.
         </p>
         <ul class="text-sm text-slate-600 space-y-2">
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Pembuatan website</li>
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Branding & identitas visual</li>
-          <li><i class="fas fa-check text-green-500 mr-2"></i>Setup pembayaran QRIS</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Pembuatan website toko online</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Branding dan identitas visual</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Setup pembayaran QRIS</li>
+          <li><i class="fas fa-check text-amber-400 mr-2"></i>Pemasaran digital dasar</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Tentang Section -->
-<section id="tentang" class="py-20 px-6 bg-white">
+<!-- Stats Banner Section -->
+<section class="py-12 px-6 bg-slate-950 text-white">
   <div class="max-w-7xl mx-auto">
-    <div class="grid md:grid-cols-2 gap-12 items-center">
-      <div>
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=500&auto=format&fit=crop"
-             class="rounded-2xl shadow-lg w-full">
+    <div class="grid md:grid-cols-4 gap-8 text-center">
+      <div class="flex flex-col items-center">
+        <i class="fas fa-users text-4xl icon-gold mb-4"></i>
+        <div class="text-3xl font-bold">100+</div>
+        <p>UMKM Dibimbu</p>
       </div>
-      <div>
-        <h2 class="text-4xl font-bold mb-6 gradient-text">Tentang Rio Kurniawan</h2>
-        <p class="text-lg text-slate-600 mb-4">
-          Petugas PPH & Penyelia Halal dengan pengalaman lebih dari 15 tahun di bidang sertifikasi halal dan pengembangan UMKM.
-        </p>
-        <p class="text-lg text-slate-600 mb-6">
-          Rio berkomitmen untuk membantu UMKM Indonesia mencapai sertifikasi halal, mengakses pembiayaan melalui program MBG, dan berkembang di era digital.
-        </p>
-        
-        <div class="space-y-4">
-          <div class="flex items-start gap-4">
-            <i class="fas fa-award text-blue-600 text-2xl mt-1"></i>
-            <div>
-              <h4 class="font-bold mb-1">Sertifikasi Internasional</h4>
-              <p class="text-slate-600 text-sm">Tersertifikasi oleh lembaga halal terkemuka</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-4">
-            <i class="fas fa-users text-cyan-600 text-2xl mt-1"></i>
-            <div>
-              <h4 class="font-bold mb-1">500+ Klien Puas</h4>
-              <p class="text-slate-600 text-sm">Telah membantu ratusan UMKM berkembang</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-4">
-            <i class="fas fa-handshake text-blue-400 text-2xl mt-1"></i>
-            <div>
-              <h4 class="font-bold mb-1">Mitra Terpercaya</h4>
-              <p class="text-slate-600 text-sm">Bekerja sama dengan institusi pemerintah & swasta</p>
-            </div>
-          </div>
-        </div>
+      <div class="flex flex-col items-center">
+        <i class="fas fa-certificate text-4xl icon-gold mb-4"></i>
+        <div class="text-3xl font-bold">200+</div>
+        <p>Sertifikasi Halal</p>
+      </div>
+      <div class="flex flex-col items-center">
+        <i class="fas fa-handshake text-4xl icon-gold mb-4"></i>
+        <div class="text-3xl font-bold">50+</div>
+        <p>Program MBG</p>
+      </div>
+      <div class="flex flex-col items-center">
+        <i class="fas fa-star text-4xl icon-gold mb-4"></i>
+        <div class="text-3xl font-bold">100%</div>
+        <p>Kepuasan Klien</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Process Section -->
-<section class="py-20 px-6 bg-slate-100">
+<!-- Keunggulan Section -->
+<section id="keunggulan" class="py-20 px-6 bg-white">
   <div class="max-w-7xl mx-auto">
     <div class="text-center mb-16">
-      <h2 class="text-4xl font-bold mb-4 gradient-text">Proses Kerja Kami</h2>
-      <p class="text-xl text-slate-600">Langkah-langkah sederhana untuk kesuksesan bisnis Anda</p>
+      <h2 class="text-4xl font-bold mb-4">HUBUNGI KAMI</h2>
+      <p class="text-xl text-slate-600">Siap membimbu kebutuhan sertifikasi dan legalitas usaha Anda.</p>
     </div>
 
-    <div class="grid md:grid-cols-4 gap-6">
-      <div class="text-center">
-        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
-        <h3 class="font-bold mb-2">Konsultasi</h3>
-        <p class="text-slate-600 text-sm">Diskusi kebutuhan bisnis Anda secara detail</p>
-      </div>
-      <div class="text-center">
-        <div class="bg-cyan-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
-        <h3 class="font-bold mb-2">Analisis</h3>
-        <p class="text-slate-600 text-sm">Penilaian kesiapan dan kelayakan usaha</p>
-      </div>
-      <div class="text-center">
-        <div class="bg-blue-500 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
-        <h3 class="font-bold mb-2">Implementasi</h3>
-        <p class="text-slate-600 text-sm">Persiapan dan pendampingan penuh</p>
-      </div>
-      <div class="text-center">
-        <div class="bg-blue-400 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
-        <h3 class="font-bold mb-2">Monitoring</h3>
-        <p class="text-slate-600 text-sm">Evaluasi dan dukungan berkelanjutan</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Testimoni Section -->
-<section id="testimoni" class="py-20 px-6 bg-white">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center mb-16">
-      <h2 class="text-4xl font-bold mb-4 gradient-text">Testimoni Klien</h2>
-      <p class="text-xl text-slate-600">Kepuasan klien adalah prioritas utama kami</p>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="hover-scale bg-slate-50 p-8 rounded-2xl shadow-lg border-l-4 border-blue-600">
-        <div class="flex items-center gap-2 mb-4">
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-        </div>
-        <p class="text-slate-600 mb-4">
-          "Rio sangat profesional dan berpengalaman. Kami berhasil mendapatkan sertifikasi halal dalam 3 bulan. Highly recommended!"
-        </p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full"></div>
-          <div>
-            <h4 class="font-bold">Siti Nurhaliza</h4>
-            <p class="text-sm text-slate-500">Owner Kue Homemade</p>
-          </div>
-        </div>
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="text-center p-8 bg-slate-50 rounded-2xl hover-scale">
+        <i class="fas fa-headset text-5xl icon-gold mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">Konsultasi</h3>
+        <p class="text-sm text-slate-600">Gratis konsultasi dan analisis kebutuhan usaha Anda</p>
       </div>
 
-      <div class="hover-scale bg-slate-50 p-8 rounded-2xl shadow-lg border-l-4 border-cyan-600">
-        <div class="flex items-center gap-2 mb-4">
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-        </div>
-        <p class="text-slate-600 mb-4">
-          "Bantuan Rio untuk program MBG sangat membantu kami mendapatkan pembiayaan. Proses menjadi lebih mudah dan cepat."
-        </p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full"></div>
-          <div>
-            <h4 class="font-bold">Budi Santoso</h4>
-            <p class="text-sm text-slate-500">Pemilik Furniture UMKM</p>
-          </div>
-        </div>
+      <div class="text-center p-8 bg-slate-50 rounded-2xl hover-scale">
+        <i class="fas fa-clock text-5xl icon-gold mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">Proses Cepat</h3>
+        <p class="text-sm text-slate-600">Proses pendampingan efisien dan sesuai standar</p>
       </div>
 
-      <div class="hover-scale bg-slate-50 p-8 rounded-2xl shadow-lg border-l-4 border-blue-400">
-        <div class="flex items-center gap-2 mb-4">
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-          <i class="fas fa-star text-yellow-400"></i>
-        </div>
-        <p class="text-slate-600 mb-4">
-          "Website dan branding yang dibuat Rio meningkatkan penjualan online kami hingga 300%. Luar biasa sekali!"
-        </p>
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-full"></div>
-          <div>
-            <h4 class="font-bold">Eka Putri</h4>
-            <p class="text-sm text-slate-500">Pemilik Batik Online Store</p>
-          </div>
-        </div>
+      <div class="text-center p-8 bg-slate-50 rounded-2xl hover-scale">
+        <i class="fas fa-check-circle text-5xl icon-gold mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">Terpercaya</h3>
+        <p class="text-sm text-slate-600">Layanan amanah hingga sertifikasi terbit</p>
+      </div>
+
+      <div class="text-center p-8 bg-slate-50 rounded-2xl hover-scale">
+        <i class="fas fa-users text-5xl icon-gold mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">Pendampingan</h3>
+        <p class="text-sm text-slate-600">Pendampingan dari awal hingga akhir terbit sertifikat</p>
       </div>
     </div>
   </div>
@@ -320,7 +324,7 @@
 <section class="py-20 px-6 bg-slate-100">
   <div class="max-w-4xl mx-auto">
     <div class="text-center mb-16">
-      <h2 class="text-4xl font-bold mb-4 gradient-text">Pertanyaan Umum (FAQ)</h2>
+      <h2 class="text-4xl font-bold mb-4">Pertanyaan Umum (FAQ)</h2>
       <p class="text-xl text-slate-600">Jawaban untuk pertanyaan Anda</p>
     </div>
 
@@ -328,7 +332,7 @@
       <div class="bg-white p-6 rounded-xl shadow-lg">
         <div class="flex justify-between items-center cursor-pointer" onclick="toggleFAQ(this)">
           <h4 class="font-bold text-lg">Berapa lama proses sertifikasi halal?</h4>
-          <i class="fas fa-chevron-down text-blue-600"></i>
+          <i class="fas fa-chevron-down icon-gold"></i>
         </div>
         <p class="text-slate-600 mt-4 hidden">
           Proses sertifikasi halal biasanya memakan waktu 2-4 bulan tergantung jenis produk dan kesiapan dokumen. Kami akan mempercepat proses sesuai kebutuhan Anda.
@@ -338,7 +342,7 @@
       <div class="bg-white p-6 rounded-xl shadow-lg">
         <div class="flex justify-between items-center cursor-pointer" onclick="toggleFAQ(this)">
           <h4 class="font-bold text-lg">Apakah ada biaya tersembunyi?</h4>
-          <i class="fas fa-chevron-down text-blue-600"></i>
+          <i class="fas fa-chevron-down icon-gold"></i>
         </div>
         <p class="text-slate-600 mt-4 hidden">
           Tidak ada biaya tersembunyi. Semua biaya akan kami jelaskan di awal sebelum Anda membuat keputusan.
@@ -347,21 +351,21 @@
 
       <div class="bg-white p-6 rounded-xl shadow-lg">
         <div class="flex justify-between items-center cursor-pointer" onclick="toggleFAQ(this)">
-          <h4 class="font-bold text-lg">Apakah sertifikasi halal wajib untuk semua UMKM?</h4>
-          <i class="fas fa-chevron-down text-blue-600"></i>
+          <h4 class="font-bold text-lg">Bagaimana cara memulai konsultasi?</h4>
+          <i class="fas fa-chevron-down icon-gold"></i>
         </div>
         <p class="text-slate-600 mt-4 hidden">
-          Sertifikasi halal sangat penting untuk produk makanan dan minuman. Untuk produk lain, sertifikasi halal dapat meningkatkan kepercayaan konsumen secara signifikan.
+          Hubungi kami melalui WhatsApp di nomor 085641506967. Konsultasi awal gratis tanpa biaya apapun.
         </p>
       </div>
 
       <div class="bg-white p-6 rounded-xl shadow-lg">
         <div class="flex justify-between items-center cursor-pointer" onclick="toggleFAQ(this)">
-          <h4 class="font-bold text-lg">Bagaimana cara memulai konsultasi?</h4>
-          <i class="fas fa-chevron-down text-blue-600"></i>
+          <h4 class="font-bold text-lg">Apakah sertifikasi halal wajib untuk UMKM?</h4>
+          <i class="fas fa-chevron-down icon-gold"></i>
         </div>
         <p class="text-slate-600 mt-4 hidden">
-          Anda dapat menghubungi kami melalui WhatsApp, telepon, atau mengisi formulir kontak di halaman ini. Konsultasi awal gratis!
+          Sertifikasi halal sangat penting terutama untuk produk makanan. Ini meningkatkan kepercayaan konsumen dan membuka akses pasar yang lebih luas.
         </p>
       </div>
     </div>
@@ -369,14 +373,14 @@
 </section>
 
 <!-- CTA Section -->
-<section class="py-16 px-6 bg-gradient-to-r from-blue-900 to-cyan-600 text-white">
+<section class="py-16 px-6 bg-gradient-to-r from-slate-950 to-blue-950 text-white">
   <div class="max-w-4xl mx-auto text-center">
     <h2 class="text-4xl font-bold mb-6">Siap Mengembangkan Bisnis Anda?</h2>
-    <p class="text-xl text-slate-200 mb-8">
-      Jangan tunda lagi. Hubungi kami hari ini untuk konsultasi gratis dan mulai perjalanan kesuksesan bisnis Anda.
+    <p class="text-xl text-slate-300 mb-8">
+      Jangan tunda lagi. Hubungi Rio Kurniawan hari ini untuk konsultasi gratis.
     </p>
-    <a href="#kontak" class="bg-white text-blue-900 px-10 py-4 rounded-lg font-bold text-lg hover:bg-slate-100 transition inline-block">
-      Hubungi Kami Sekarang
+    <a href="https://wa.me/6285641506967" target="_blank" class="badge-gold px-10 py-4 rounded-lg font-bold text-lg hover:bg-amber-600 transition inline-flex items-center gap-2">
+      <i class="fas fa-whatsapp"></i> Hubungi Kami Sekarang
     </a>
   </div>
 </section>
@@ -385,39 +389,39 @@
 <section id="kontak" class="py-20 px-6 bg-white">
   <div class="max-w-4xl mx-auto">
     <div class="text-center mb-16">
-      <h2 class="text-4xl font-bold mb-4 gradient-text">Hubungi Kami</h2>
+      <h2 class="text-4xl font-bold mb-4">Hubungi Kami</h2>
       <p class="text-xl text-slate-600">Kami siap membantu mewujudkan impian bisnis Anda</p>
     </div>
 
-    <div class="grid md:grid-cols-2 gap-8 mb-12">
+    <div class="grid md:grid-cols-2 gap-8">
       <div class="bg-slate-50 p-8 rounded-2xl">
-        <h3 class="text-2xl font-bold mb-6">Informasi Kontak</h3>
+        <h3 class="text-2xl font-bold mb-8">Informasi Kontak</h3>
         
         <div class="space-y-6">
           <div class="flex gap-4">
-            <div class="text-blue-600 text-2xl">
+            <div class="text-amber-400 text-2xl">
               <i class="fas fa-phone"></i>
             </div>
             <div>
               <h4 class="font-bold mb-1">Telepon</h4>
-              <a href="tel:085641506967" class="text-slate-600 hover:text-blue-600">085641506967</a>
+              <a href="tel:085641506967" class="text-slate-600 hover:text-amber-400">085641506967</a>
             </div>
           </div>
 
           <div class="flex gap-4">
-            <div class="text-cyan-600 text-2xl">
+            <div class="text-amber-400 text-2xl">
               <i class="fas fa-whatsapp"></i>
             </div>
             <div>
               <h4 class="font-bold mb-1">WhatsApp</h4>
-              <a href="https://wa.me/6285641506967" target="_blank" class="text-slate-600 hover:text-cyan-600">
-                085641506967
+              <a href="https://wa.me/6285641506967" target="_blank" class="text-slate-600 hover:text-amber-400">
+                085641506967 (Chat Langsung)
               </a>
             </div>
           </div>
 
           <div class="flex gap-4">
-            <div class="text-blue-500 text-2xl">
+            <div class="text-amber-400 text-2xl">
               <i class="fas fa-map-marker-alt"></i>
             </div>
             <div>
@@ -427,7 +431,17 @@
           </div>
 
           <div class="flex gap-4">
-            <div class="text-green-600 text-2xl">
+            <div class="text-amber-400 text-2xl">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <h4 class="font-bold mb-1">Email</h4>
+              <a href="mailto:riokurniawan.pph@gmail.com" class="text-slate-600 hover:text-amber-400">riokurniawan.pph@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="flex gap-4">
+            <div class="text-amber-400 text-2xl">
               <i class="fas fa-clock"></i>
             </div>
             <div>
@@ -438,19 +452,19 @@
           </div>
         </div>
 
-        <div class="mt-8">
-          <h4 class="font-bold mb-4">Ikuti Kami</h4>
+        <div class="mt-8 pt-8 border-t">
+          <h4 class="font-bold mb-4">Ikuti Kami di Media Sosial</h4>
           <div class="flex gap-4">
-            <a href="#" class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700">
+            <a href="#" class="w-12 h-12 bg-slate-950 text-white rounded-full flex items-center justify-center hover:bg-amber-400 transition">
               <i class="fab fa-facebook-f"></i>
             </a>
-            <a href="#" class="w-10 h-10 bg-pink-600 text-white rounded-full flex items-center justify-center hover:bg-pink-700">
+            <a href="#" class="w-12 h-12 bg-slate-950 text-white rounded-full flex items-center justify-center hover:bg-amber-400 transition">
               <i class="fab fa-instagram"></i>
             </a>
-            <a href="#" class="w-10 h-10 bg-blue-400 text-white rounded-full flex items-center justify-center hover:bg-blue-500">
-              <i class="fab fa-twitter"></i>
+            <a href="#" class="w-12 h-12 bg-slate-950 text-white rounded-full flex items-center justify-center hover:bg-amber-400 transition">
+              <i class="fab fa-youtube"></i>
             </a>
-            <a href="#" class="w-10 h-10 bg-blue-700 text-white rounded-full flex items-center justify-center hover:bg-blue-800">
+            <a href="#" class="w-12 h-12 bg-slate-950 text-white rounded-full flex items-center justify-center hover:bg-amber-400 transition">
               <i class="fab fa-linkedin-in"></i>
             </a>
           </div>
@@ -462,36 +476,36 @@
         <form class="space-y-4">
           <div>
             <label class="block text-sm font-bold mb-2">Nama Lengkap</label>
-            <input type="text" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600">
+            <input type="text" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-amber-400">
           </div>
 
           <div>
             <label class="block text-sm font-bold mb-2">Email</label>
-            <input type="email" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600">
+            <input type="email" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-amber-400">
           </div>
 
           <div>
             <label class="block text-sm font-bold mb-2">Nomor WhatsApp</label>
-            <input type="tel" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600">
+            <input type="tel" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-amber-400">
           </div>
 
           <div>
             <label class="block text-sm font-bold mb-2">Layanan yang Diminati</label>
-            <select required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600">
+            <select required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-amber-400">
               <option>Pilih Layanan</option>
               <option>Sertifikasi Halal</option>
               <option>Pendampingan MBG</option>
               <option>Digitalisasi UMKM</option>
-              <option>Lainnya</option>
+              <option>Konsultasi Umum</option>
             </select>
           </div>
 
           <div>
             <label class="block text-sm font-bold mb-2">Pesan</label>
-            <textarea rows="4" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-blue-600"></textarea>
+            <textarea rows="4" required class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:border-amber-400"></textarea>
           </div>
 
-          <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-6 py-3 rounded-lg font-bold hover:shadow-lg transition">
+          <button type="submit" class="w-full badge-gold px-6 py-3 rounded-lg font-bold hover:bg-amber-600 transition">
             Kirim Pesan
           </button>
         </form>
@@ -501,38 +515,47 @@
 </section>
 
 <!-- Footer -->
-<footer class="bg-slate-950 text-slate-300 py-8 px-6">
+<footer class="bg-slate-950 text-slate-300 py-12 px-6">
   <div class="max-w-7xl mx-auto">
     <div class="grid md:grid-cols-4 gap-8 mb-8">
       <div>
-        <h4 class="font-bold text-white mb-4">Rio Kurniawan</h4>
+        <h4 class="font-bold text-white mb-4 flex items-center gap-2">
+          <i class="fas fa-shield text-amber-400"></i>
+          Rio Kurniawan
+        </h4>
         <p class="text-sm">Petugas PPH & Penyelia Halal berpengalaman untuk kesuksesan UMKM Anda.</p>
       </div>
       <div>
         <h4 class="font-bold text-white mb-4">Layanan</h4>
         <ul class="text-sm space-y-2">
-          <li><a href="#layanan" class="hover:text-white transition">Sertifikasi Halal</a></li>
-          <li><a href="#layanan" class="hover:text-white transition">Pendampingan MBG</a></li>
-          <li><a href="#layanan" class="hover:text-white transition">Digitalisasi UMKM</a></li>
+          <li><a href="#layanan" class="hover:text-amber-400 transition">Sertifikasi Halal</a></li>
+          <li><a href="#layanan" class="hover:text-amber-400 transition">Pendampingan MBG</a></li>
+          <li><a href="#layanan" class="hover:text-amber-400 transition">Digitalisasi UMKM</a></li>
         </ul>
       </div>
       <div>
-        <h4 class="font-bold text-white mb-4">Tautan</h4>
+        <h4 class="font-bold text-white mb-4">Tautan Cepat</h4>
         <ul class="text-sm space-y-2">
-          <li><a href="#beranda" class="hover:text-white transition">Beranda</a></li>
-          <li><a href="#tentang" class="hover:text-white transition">Tentang</a></li>
-          <li><a href="#kontak" class="hover:text-white transition">Kontak</a></li>
+          <li><a href="#beranda" class="hover:text-amber-400 transition">Beranda</a></li>
+          <li><a href="#tentang" class="hover:text-amber-400 transition">Tentang</a></li>
+          <li><a href="#kontak" class="hover:text-amber-400 transition">Kontak</a></li>
         </ul>
       </div>
       <div>
-        <h4 class="font-bold text-white mb-4">Kontak Cepat</h4>
-        <p class="text-sm">WhatsApp: 085641506967</p>
-        <p class="text-sm">Purworejo, Jawa Tengah</p>
+        <h4 class="font-bold text-white mb-4">Kontak Langsung</h4>
+        <p class="text-sm mb-2">
+          <i class="fas fa-phone text-amber-400 mr-2"></i>
+          <a href="tel:085641506967" class="hover:text-amber-400">085641506967</a>
+        </p>
+        <p class="text-sm">
+          <i class="fas fa-map-marker-alt text-amber-400 mr-2"></i>
+          Purworejo, Bagelen, JT
+        </p>
       </div>
     </div>
 
     <div class="border-t border-slate-700 pt-8 text-center text-sm">
-      <p>© 2026 Rio Kurniawan - Sertifikasi UMKM & MBG. Semua hak dilindungi.</p>
+      <p>© 2026 Rio Kurniawan - Petugas PPH & Penyelia Halal | Semua Hak Dilindungi</p>
     </div>
   </div>
 </footer>
